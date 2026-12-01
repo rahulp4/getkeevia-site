@@ -1,0 +1,459 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keevia – Private AI for Files on Mac | Search & Chat with Documents</title>
+<meta name="description" content="Search PDFs, Word, scans, recordings and videos by meaning, ask questions with sourced answers, and turn documents into Excel or branded PDFs. Private, offline, on your Mac.">
+<link rel="canonical" href="https://getkeevia.com/">
+<meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0A1530" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Keevia">
+<meta property="og:title" content="Keevia – Private AI for your files">
+<meta property="og:description" content="Search PDFs, Word, scans, recordings and videos by meaning, ask questions with sourced answers, and turn documents into Excel or branded PDFs. Private, offline, on your Mac.">
+<meta property="og:url" content="https://getkeevia.com/">
+<meta property="og:image" content="https://getkeevia.com/assets/img/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/assets/fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/styles.css">
+<script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('keevia-theme');if(t==='dark'||t==='light')d.setAttribute('data-theme',t);}catch(e){}})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Keevia", "operatingSystem": "macOS 14 or later", "applicationCategory": "BusinessApplication", "applicationSubCategory": "Productivity", "description": "Search PDFs, Word, scans, recordings and videos by meaning, ask questions with sourced answers, and turn documents into Excel or branded PDFs. Private, offline, on your Mac.", "url": "https://getkeevia.com/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Free download. Keevia Pro is a one-time in-app purchase."}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Keevia really private?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Your files are read and processed on your Mac. Nothing is uploaded, there is no account, and Keevia collects no data. The only network use is the one-time model downloads, plus any online service you deliberately connect yourself."}}, {"@type": "Question", "name": "Does it work without internet?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. After the models are downloaded once, search, chat, scans, recordings and templates all work offline."}}, {"@type": "Question", "name": "Is it only for PDFs?", "acceptedAnswer": {"@type": "Answer", "text": "No. Keevia reads Word, Excel, PowerPoint, OpenDocument, text, Markdown and HTML files, scanned pages, photos and screenshots, and (with Pro) recordings and videos."}}, {"@type": "Question", "name": "How is this different from the Mac's built-in search?", "acceptedAnswer": {"@type": "Answer", "text": "Built-in search matches file names and words. Keevia understands meaning, so it finds the right passage even when the words differ, answers questions about what your files say, and shows exactly where the answer came from."}}, {"@type": "Question", "name": "Can I trust the answers?", "acceptedAnswer": {"@type": "Answer", "text": "Every answer shows its sources, and one click opens the file at that page or moment, so you can check it. If the answer isn't in your files, Keevia says so."}}, {"@type": "Question", "name": "Is there a subscription?", "acceptedAnswer": {"@type": "Answer", "text": "No. Keevia Pro is a one-time purchase through Apple, restorable on all your Macs."}}, {"@type": "Question", "name": "Which Macs are supported?", "acceptedAnswer": {"@type": "Answer", "text": "Macs with Apple silicon (M1 or later) running macOS 14 or later. 8 GB of memory works; 16 GB is more comfortable."}}, {"@type": "Question", "name": "Does it change or move my files?", "acceptedAnswer": {"@type": "Answer", "text": "Never. Keevia only reads the files you choose. Removing a file from Keevia removes it from the index, not from your Mac."}}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/" aria-label="Keevia home">
+      <img class="logo-light" src="/assets/brand/keevia-logo.svg" alt="Keevia" width="141" height="30">
+      <img class="logo-dark" src="/assets/brand/keevia-logo-white.svg" alt="Keevia" width="141" height="30">
+    </a>
+    <nav id="site-nav" class="nav" aria-label="Main">
+      <a href="/#features">Features</a><a href="/#privacy">Privacy</a><a href="/pricing/">Pricing</a><a href="/support/">Support</a>
+      <a class="btn btn-primary nav-cta" href="https://apps.apple.com/app/keevia/id0000000000">Get Keevia on the Mac App Store</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn theme-toggle" type="button" aria-label="Switch colour theme">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <button class="icon-btn menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <a class="btn btn-primary" href="https://apps.apple.com/app/keevia/id0000000000">Get Keevia</a>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Everything you've kept. Now it answers.</h1>
+      <p class="lede">Keevia is a private AI for your Mac. Search your documents, scans, recordings and videos by meaning, ask questions with sourced answers, and turn files into Excel sheets and branded PDFs. All on your Mac. Nothing uploaded.</p>
+      <div class="btn-row">
+        <!-- Swap this button for Apple's official "Download on the Mac App Store" badge (see README). -->
+        <a class="btn btn-primary" href="https://apps.apple.com/app/keevia/id0000000000">Get Keevia on the Mac App Store</a>
+        <a class="btn btn-ghost" href="#how">See how it works</a>
+      </div>
+      <p class="fineprint">Free download. macOS 14 or later on Apple silicon.</p>
+    </div>
+
+    <div class="demo" role="img" aria-label="Illustration: Keevia answers “What is the joining bonus in the offer letter?” and cites offer_letter.pdf, page 2, where the sentence is highlighted.">
+      <div class="demo-page" aria-hidden="true">
+        <div class="page-meta"><span>offer_letter.pdf</span><span>Page 2 of 3</span></div>
+        <div class="page-title">Compensation</div>
+        <div class="line" style="width:94%"></div>
+        <div class="line" style="width:88%"></div>
+        <div class="line" style="width:70%"></div>
+        <p><mark>You will receive a one-time joining bonus of 5,000 USD, paid with your first month's salary.</mark></p>
+        <div class="line" style="width:91%"></div>
+        <div class="line" style="width:84%"></div>
+        <div class="line" style="width:60%"></div>
+      </div>
+      <div class="demo-window" aria-hidden="true">
+        <div class="window-bar"><i></i><i></i><i></i><span>Chat</span><span class="status">Air-gapped &amp; Local</span></div>
+        <div class="demo-body">
+          <div class="bubble-q">What is the joining bonus in the offer letter?</div>
+          <div class="bubble-a">
+            <p>The offer letter gives a one-time joining bonus of 5,000 USD, paid with the first month's salary. <span class="cite">1</span></p>
+            <div class="chips">
+              <span class="chip active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg> offer_letter.pdf, page 2</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="trust" aria-label="Keevia in short">
+  <div class="wrap">
+    <ul>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg> Runs on your Mac</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M2 8.5a15 15 0 0 1 4.2-2.6M9.8 5.2A15 15 0 0 1 22 8.5M5 12a10 10 0 0 1 3.5-2M12.6 9.1A10 10 0 0 1 19 12M8.5 15.5a5 5 0 0 1 7 0"/><path d="m3 3 18 18"/><circle cx="12" cy="19" r="1"/></svg> Offline after a one-time download</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="8" r="4"/><path d="M3 21a7 7 0 0 1 12.5-4.3M17 15l4 4m0-4-4 4"/></svg> No account</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 4.4 3 7.6 7 9 4-1.4 7-4.6 7-9V6z"/><path d="m9 12 2 2 4-4"/></svg> No data collected</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg> One-time Pro, no subscription</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" id="how">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>How it works</h2>
+      <p>Three steps, and your files never leave the Mac.</p>
+    </div>
+    <ol class="steps">
+      <li>
+        <h3>Add your folders</h3>
+        <p>Choose the folders to include. Keevia reads every supported file inside, on your Mac, and keeps watching them: new, changed, moved and deleted files are picked up automatically.</p>
+      </li>
+      <li>
+        <h3>Search or ask</h3>
+        <p>Search in your own words, or ask a question in Chat. Answers come from your files and list their sources: file and page, slide, or the minute in a recording.</p>
+      </li>
+      <li>
+        <h3>Act on it</h3>
+        <p>Open the source at the right page, copy or email the answer, or run a template to turn documents into an Excel sheet or branded PDF reports.</p>
+      </li>
+    </ol>
+    <p class="note"><strong>First launch.</strong> Keevia asks before downloading anything and shows the size. The search model (about 310 MB) is downloaded once. Chat, templates and listening to recordings use the Gemma 4 language model (about 3.4 GB), downloaded the first time one of these is used. After that, Keevia works offline.</p>
+  </div>
+</section>
+
+<section class="section features" id="features">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>One place for everything you've kept</h2>
+      <p>Documents, scans, photos of papers, recordings and videos. Keevia reads them all on your Mac and answers from them.</p>
+    </div>
+
+    <article class="feature">
+      <div class="feature-text">
+        <h2>Find it by what it means.</h2>
+        <p class="lede">Type what you're looking for the way you'd say it. Keevia finds the passages that mean the same thing, even when they use different words.</p>
+        <ul class="ticks">
+          <li>Search in 100+ languages. A question in one language can find a document written in another.</li>
+          <li>Turn on exact keyword matches for names, numbers and codes.</li>
+          <li>Filter by file type, date and folder, and save the searches you repeat.</li>
+          <li>Open a PDF at the matching page with your words highlighted.</li>
+          <li>Quick Search from any app with Shift-Command-Space.</li>
+        </ul>
+        <p class="example">Searching “who pays the deposit if the sale falls through” finds the escrow clause of a purchase agreement that never uses the word “pays”.</p>
+      </div>
+      <!-- SCREENSHOT: Search results with the Quick Look inspector. Replace the .mock div with <img src="/assets/img/screens/search.png" alt="..."> -->
+      <figure class="shot" aria-label="Illustration of search results">
+        <div class="mock" aria-hidden="true">
+          <div class="searchbox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg> who pays the deposit if the sale falls through</div>
+          <div class="result top">
+            <div class="file"><span>purchase_agreement.pdf</span><span class="where">page 7</span></div>
+            <p>If the sale does not complete, <mark>the escrow deposit is returned to the buyer</mark> within ten business days…</p>
+          </div>
+          <div class="result">
+            <div class="file"><span>closing_checklist.docx</span><span class="where">page 2</span></div>
+            <p>Confirm <mark>who holds the deposit</mark> and the conditions for its release.</p>
+          </div>
+          <div class="result">
+            <div class="file"><span>scan_addendum.pdf <span class="badge-scan">From scan</span></span><span class="where">page 1</span></div>
+            <p>Addendum B: <mark>deposit refund</mark> if financing is not approved.</p>
+          </div>
+        </div>
+      </figure>
+    </article>
+
+    <article class="feature">
+      <div class="feature-text">
+        <h2>Answers you can check.</h2>
+        <p class="lede">Ask a question in plain language. The answer is written from your own files by Google's Gemma 4 model, running on your Mac, and every answer cites its sources.</p>
+        <ul class="ticks">
+          <li>Sources appear as chips: file and page, slide, or the time in a recording. Click one to open it at that spot.</li>
+          <li>Follow-up questions remember the conversation.</li>
+          <li>If the answer isn't in your files, Keevia says so instead of inventing one.</li>
+          <li>Answer from one folder: one client, one project, one candidate. <span class="pro">PRO</span></li>
+        </ul>
+      </div>
+      <!-- SCREENSHOT: Chat answer with source chips. -->
+      <figure class="shot" aria-label="Illustration of a chat answer with sources">
+        <div class="mock" aria-hidden="true">
+          <div class="bubble-q">Which contracts renew automatically this year?</div>
+          <div class="bubble-a">
+            <p>Two contracts renew automatically: the office lease renews on 1 March unless notice is given 60 days before <span class="cite">1</span>, and the cleaning services agreement renews each June <span class="cite">2</span>.</p>
+            <div class="chips">
+              <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg> office_lease.pdf, page 4</span>
+              <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg> cleaning_agreement.docx, page 1</span>
+            </div>
+          </div>
+        </div>
+      </figure>
+    </article>
+
+    <article class="feature">
+      <div class="feature-text">
+        <h2>Scans, photos, recordings and videos.</h2>
+        <p class="lede">Not just PDFs. Keevia reads text in scans and photos of documents, and hears what was said in recordings and videos, all on your Mac.</p>
+        <ul class="ticks">
+          <li>Printed text and neat English handwriting in scans, photos and screenshots become searchable.</li>
+          <li>Word, Excel, PowerPoint, OpenDocument, text, Markdown and HTML.</li>
+          <li>Speech in recordings and videos is transcribed on your Mac, so you can search and ask about what was said. <span class="pro">PRO</span></li>
+          <li>Find pictures and video scenes by what they show. <span class="pro">PRO</span></li>
+        </ul>
+        <p class="example">Attach a 10-minute meeting recording and ask “who leads the irrigation project and by when?” The answer points to 0:30–0:53.</p>
+      </div>
+      <!-- SCREENSHOT: Chat answer citing a recording with times. -->
+      <figure class="shot" aria-label="Illustration of an answer citing a recording">
+        <div class="mock" aria-hidden="true">
+          <div class="bubble-q">Who leads the irrigation project and by when?</div>
+          <div class="bubble-a">
+            <p>Priya leads the drip irrigation project and plans to finish the first field by the end of April. <span class="cite">1</span></p>
+          </div>
+          <div class="result">
+            <div class="file"><span>team_meeting.m4a</span><span class="where">0:30–0:53</span></div>
+            <div class="wave">
+              <i style="height:30%"></i><i style="height:55%"></i><i style="height:40%"></i><i style="height:70%"></i><i style="height:35%"></i><i style="height:50%"></i>
+              <i class="hot" style="height:80%"></i><i class="hot" style="height:60%"></i><i class="hot" style="height:95%"></i><i class="hot" style="height:70%"></i><i class="hot" style="height:85%"></i><i class="hot" style="height:55%"></i>
+              <i style="height:45%"></i><i style="height:60%"></i><i style="height:30%"></i><i style="height:50%"></i><i style="height:40%"></i><i style="height:25%"></i><i style="height:45%"></i><i style="height:35%"></i>
+            </div>
+            <div class="timecode"><span>0:00</span><span>10:12</span></div>
+          </div>
+          <div class="chips"><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg> team_meeting.m4a, 0:30–0:53</span></div>
+        </div>
+      </figure>
+    </article>
+
+    <article class="feature">
+      <div class="feature-text">
+        <h2>From a folder of résumés to one Excel sheet. <span class="pro">PRO</span></h2>
+        <p class="lede">Pick the details you need, point Keevia at a folder, and get one clean Excel sheet: one row per document, every value traceable to its page.</p>
+        <ul class="ticks">
+          <li>Start from the ready-made Candidate profile: 30 fields from contact details to notice period and expected salary.</li>
+          <li>Total experience, gaps over six months and current employer are worked out from the job dates.</li>
+          <li>Every value shows the page and the exact words it came from. Conflicts are flagged, not silently picked.</li>
+          <li>Accept, edit or reject values, then export. Free includes three template runs.</li>
+        </ul>
+        <p class="example">A résumé says 25 years of experience on page 1 and 22 years on page 5. Keevia flags the conflict and shows both pages.</p>
+      </div>
+      <!-- SCREENSHOT: Review screen with values, sources and a Conflict. -->
+      <figure class="shot" aria-label="Illustration of the review screen">
+        <div class="mock" aria-hidden="true">
+          <table class="review">
+            <thead><tr><th>Field</th><th>Value</th><th>Status</th></tr></thead>
+            <tbody>
+              <tr><td>Current employer</td><td>Harbor &amp; Pine Logistics<span class="src">page 1: “Currently at Harbor &amp; Pine Logistics”</span></td><td><span class="status-pill s-found">Found</span></td></tr>
+              <tr class="conflict-row"><td>Total experience</td><td>25 years or 22 years?<span class="src">page 1: “25 years” · page 5: “more than 22 years”</span></td><td><span class="status-pill s-conflict">Conflict</span></td></tr>
+              <tr><td>Notice period</td><td>60 days<span class="src">page 2: “notice period of 60 days”</span></td><td><span class="status-pill s-found">Found</span></td></tr>
+              <tr><td>Expected salary</td><td>Negotiable<span class="src">page 2: “expected: negotiable”</span></td><td><span class="status-pill s-check">Check</span></td></tr>
+            </tbody>
+          </table>
+          <div class="chips"><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M9 4v16"/></svg> Export to Excel, with a Sources sheet</span></div>
+        </div>
+      </figure>
+    </article>
+
+    <article class="feature">
+      <div class="feature-text">
+        <h2>Client-ready in one click. <span class="pro">PRO</span></h2>
+        <p class="lede">Turn reviewed results into polished PDFs with your firm's identity, ready to send to a client.</p>
+        <ul class="ticks">
+          <li>Your logo, accent colour, header and footer, shared across every template.</li>
+          <li>Candidate profile for clients, with contact details hidden, or Internal screening with a sources page.</li>
+          <li>One PDF per document, or one combined PDF with a shortlist first.</li>
+          <li>Only reviewed values are used; empty sections are left out.</li>
+        </ul>
+      </div>
+      <!-- SCREENSHOT: The exported branded PDF, or the PDF Branding sheet. -->
+      <figure class="shot" aria-label="Illustration of a branded PDF report">
+        <div class="pdfmock" aria-hidden="true">
+          <div class="pdfpage">
+            <header><span class="firm"><i></i>Your Firm</span><span>Prepared for Alder Group</span></header>
+            <div class="pbody">
+              <h4>Candidate profile</h4>
+              <div class="role">Senior Operations Manager</div>
+              <span class="hidden">Contact details hidden</span>
+              <div class="k">Summary</div>
+              <div class="line" style="width:96%"></div><div class="line" style="width:90%"></div><div class="line" style="width:72%"></div>
+              <div class="k">Experience</div>
+              <div class="line" style="width:88%"></div><div class="line" style="width:93%"></div><div class="line" style="width:64%"></div>
+            </div>
+            <footer><span>yourfirm.com</span><span>Page 1 of 2</span></footer>
+          </div>
+        </div>
+      </figure>
+    </article>
+  </div>
+</section>
+
+<section class="section privacy" id="privacy">
+  <div class="wrap privacy-grid">
+    <div>
+      <h2>Your files never leave your Mac.</h2>
+      <p class="status-badge">Air-gapped &amp; Local</p>
+      <p style="color:#C3CEE0">Keevia's status bar shows “Air-gapped &amp; Local” while everything runs on the Mac. If you choose to connect an online service of your own, it changes to “Partially Cloud”, so you always know.</p>
+      <p class="fine">Read the full <a href="/privacy/">privacy policy</a>.</p>
+    </div>
+    <dl class="qa">
+      <div><dt>Does Keevia upload my files?</dt><dd>No. Reading, indexing, search, chat with Gemma 4, text recognition, speech transcription and templates all run on the Mac.</dd></div>
+      <div><dt>Do I need an account?</dt><dd>No. There is no sign-up and no login.</dd></div>
+      <div><dt>Does it collect data?</dt><dd>No analytics, no tracking, no ads. The App Store privacy label is “Data Not Collected”.</dd></div>
+      <div><dt>What does it connect to?</dt><dd>Only the one-time model downloads, and any optional online service you choose to connect yourself.</dd></div>
+      <div><dt>Can it read all my files?</dt><dd>No. Keevia is sandboxed by macOS and reads only the files and folders you choose. It never moves, changes or uploads your originals.</dd></div>
+      <div><dt>How is Pro bought?</dt><dd>Through Apple. We never see your name, email or payment details.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="section" id="who">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Made for people with more documents than they can remember</h2>
+      <p>And especially for professionals whose files are confidential.</p>
+    </div>
+    <div class="audiences">
+      <div class="audience lead">
+        <div><h3>Recruiters and staffing agencies</h3><p class="uses">Templates, review, Excel, branded PDFs</p></div>
+        <p>Turn a folder of résumés into one Excel sheet with contact details, experience, employers, skills, notice period and salary. Every value shows its page, so checking is fast. Export client-ready candidate profiles with your agency's logo and contact details hidden. <a href="/recruiters/">Keevia for recruiters</a></p>
+      </div>
+      <div class="audience">
+        <h3>Consultants and agencies</h3>
+        <p>Keep each client's papers in its own folder and ask about one client only. Find a clause, a figure or a decision across years of reports without uploading client data anywhere.</p>
+      </div>
+      <div class="audience">
+        <h3>Lawyers, accountants and finance teams</h3>
+        <p>Search contracts, agreements, statements and scanned letters by meaning. Answers cite the page, so they can be verified before they're relied on.</p>
+      </div>
+      <div class="audience">
+        <h3>Researchers, students and writers</h3>
+        <p>Search notes, papers and interviews across file types and languages. Ask about a recorded interview and jump to the minute where it was said.</p>
+      </div>
+      <div class="audience">
+        <h3>Small businesses and home offices</h3>
+        <p>Find the invoice, warranty, receipt photo or appointment letter you need, and get the answer with the document attached as the source.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section features" id="pricing">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Free to use. Pro once, for good.</h2>
+      <p>Keevia is a free download with a genuinely useful free version. Keevia Pro is a one-time purchase: no subscription. Try Pro features free, three times each, on your own files.</p>
+    </div>
+    <div class="plans">
+      <div class="plan">
+        <h3>Free</h3>
+        <p class="price">Free download</p>
+        <ul class="ticks">
+          <li>Search up to 1,000 files by meaning, keywords and filters</li>
+          <li>Scans, photos and handwriting</li>
+          <li>Quick Search from any app</li>
+          <li>20 chat answers a month with Gemma 4 on your Mac</li>
+          <li>3 saved searches, chats kept for 7 days</li>
+          <li>3 tries of each Pro feature, and 3 template runs</li>
+        </ul>
+      </div>
+      <div class="plan pro-plan">
+        <h3>Keevia Pro</h3>
+        <p class="price">One-time purchase, no subscription</p>
+        <ul class="ticks">
+          <li>Unlimited files, chat answers and saved searches</li>
+          <li>Answer from one folder; attach files, folders, recordings and videos</li>
+          <li>Search recordings and videos by what's said, pictures by what they show</li>
+          <li>Unlimited templates, your own fields, branded PDF export</li>
+          <li>Full chat history, up to a year</li>
+          <li>Unlocked on every Mac signed in with your Apple ID</li>
+        </ul>
+      </div>
+    </div>
+    <p style="margin-top:1.5rem"><a href="/pricing/">Compare Free and Pro in full</a></p>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="wrap">
+    <div class="section-head"><h2>Questions</h2></div>
+    <div class="faq">
+      <details>
+        <summary>Is Keevia really private?</summary>
+        <div><p>Yes. Your files are read and processed on your Mac. Nothing is uploaded, there is no account, and Keevia collects no data. The only network use is the one-time model downloads, plus any online service you deliberately connect yourself.</p></div>
+      </details>
+      <details>
+        <summary>Does it work without internet?</summary>
+        <div><p>Yes. After the models are downloaded once, search, chat, scans, recordings and templates all work offline.</p></div>
+      </details>
+      <details>
+        <summary>Is it only for PDFs?</summary>
+        <div><p>No. Keevia reads Word, Excel, PowerPoint, OpenDocument, text, Markdown and HTML files, scanned pages, photos and screenshots, and (with Pro) recordings and videos.</p></div>
+      </details>
+      <details>
+        <summary>How is this different from the Mac's built-in search?</summary>
+        <div><p>Built-in search matches file names and words. Keevia understands meaning, so it finds the right passage even when the words differ, answers questions about what your files say, and shows exactly where the answer came from.</p></div>
+      </details>
+      <details>
+        <summary>Can I trust the answers?</summary>
+        <div><p>Every answer shows its sources, and one click opens the file at that page or moment, so you can check it. If the answer isn't in your files, Keevia says so.</p></div>
+      </details>
+      <details>
+        <summary>Is there a subscription?</summary>
+        <div><p>No. Keevia Pro is a one-time purchase through Apple, restorable on all your Macs.</p></div>
+      </details>
+      <details>
+        <summary>Which Macs are supported?</summary>
+        <div><p>Macs with Apple silicon (M1 or later) running macOS 14 or later. 8 GB of memory works; 16 GB is more comfortable.</p></div>
+      </details>
+      <details>
+        <summary>Does it change or move my files?</summary>
+        <div><p>Never. Keevia only reads the files you choose. Removing a file from Keevia removes it from the index, not from your Mac.</p></div>
+      </details>
+    </div>
+    <p style="margin-top:1.5rem">More answers on the <a href="/support/">support page</a>.</p>
+  </div>
+</section>
+
+<section class="section cta-final">
+  <div class="wrap">
+    <div>
+      <h2>Ask your files anything.</h2>
+      <p>Free download for Macs with Apple silicon.</p>
+    </div>
+    <a class="btn btn-light" href="https://apps.apple.com/app/keevia/id0000000000">Get Keevia on the Mac App Store</a>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div>
+        <a class="brand" href="/" aria-label="Keevia home">
+          <img class="logo-light" src="/assets/brand/keevia-logo.svg" alt="Keevia" width="132" height="28">
+          <img class="logo-dark" src="/assets/brand/keevia-logo-white.svg" alt="Keevia" width="132" height="28">
+        </a>
+        <p>Private AI for everything on your Mac.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="/#features">Features</a></li>
+        <li><a href="/pricing/">Pricing</a></li>
+        <li><a href="/recruiters/">For recruiters</a></li>
+        <li><a href="/support/">Support</a></li>
+        <li><a href="/privacy/">Privacy</a></li>
+        <li><a href="/terms/">Terms</a></li>
+      </ul>
+    </div>
+    <div class="legal">
+      <p>&copy; 2026 Keevia. All rights reserved.</p>
+      <p>Gemma is provided under and subject to the <a href="https://ai.google.dev/gemma/terms">Gemma Terms of Use</a>. Keevia also uses open-source software, listed in the app under Help &gt; Acknowledgements.</p>
+      <p>Mac, macOS and Apple silicon are trademarks of Apple Inc., registered in the U.S. and other countries.</p>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/main.js" defer></script>
+</body>
+</html>
