@@ -68,7 +68,7 @@
       <li><strong>We do not collect any data.</strong> There is no account, no sign-in, no analytics, no advertising and no tracking.</li>
       <li><strong>Your files are read on your Mac.</strong> Search, chat with the built-in AI model, text recognition in scans and photos, speech transcription and templates all run on your Mac.</li>
       <li><strong>Nothing is sent to us.</strong> We do not run any server that receives your files, your questions or information about how you use the app.</li>
-      <li><strong>The only connections the app makes</strong> are the one-time model downloads, and any online service you choose to set up yourself (see “Optional services you choose to connect”).</li>
+      <li><strong>The only connections the app makes</strong> are the one-time AI model downloads. Nothing else goes online.</li>
     </ul>
 
     <h2>What stays on your Mac</h2>
@@ -89,13 +89,6 @@
 
     <h2>Network connections</h2>
     <p><strong>Model downloads.</strong> On first use, Keevia downloads its AI models from Hugging Face (huggingface.co): a search model and, when you first use chat, templates or recordings, the Gemma language model. These are downloads only; none of your files or questions are sent. Like any website, Hugging Face may see your IP address and the request when a model is downloaded, under its own privacy policy.</p>
-    <p><strong>Optional services you choose to connect.</strong> Keevia works fully on your Mac by default. In Settings you can choose to connect online services of your own instead:</p>
-    <ul>
-      <li>a cloud chat engine (an OpenAI-compatible service or Anthropic),</li>
-      <li>an online embedding service (OpenAI-compatible),</li>
-      <li>a Qdrant vector database server or Qdrant Cloud.</li>
-    </ul>
-    <p>If you turn one of these on, Keevia sends that service what it needs to do the job: for a chat engine, your question, recent conversation and relevant passages from your files; for an embedding service, the text of the files being indexed; for a Qdrant database, the index (text passages, vectors and file names). This goes <strong>directly from your Mac to the service you chose</strong>, using your own account and API key. It is never sent to us. That service's own privacy policy and terms apply. Whenever any of these is turned on, Keevia shows “Partially Cloud” instead of “Air-gapped &amp; Local”. Your API keys are stored in the app's settings on your Mac.</p>
     <p><strong>Email and sharing.</strong> When you use Email or Share, Keevia hands the content to the Mac's Mail app or share sheet. Nothing is sent unless you send it.</p>
 
     <h2>Purchases</h2>
@@ -116,7 +109,7 @@
       <li>To remove everything, delete the app, then its data folder: <code>~/Library/Containers/com.localdocai.app</code> (Finder may show it as Keevia).</li>
       <li>To remove the two Free-plan counters too, open Keychain Access, search for “Keevia” and delete both items.</li>
     </ul>
-    <p>We have no copy of your data, so there is nothing for us to delete or hand over. If you used an optional online service, contact that provider about the data you sent to it.</p>
+    <p>We have no copy of your data, so there is nothing for us to delete or hand over.</p>
 
     <h2>Changes to this policy</h2>
     <p>If this policy changes, we will update this page and the effective date above. If a change affects how your information is handled, we will also say so in the app's release notes.</p>
